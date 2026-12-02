@@ -7,15 +7,15 @@
 <meta name="description" content="Despidos, separaciones, herencias, deudas, empresas que deben reorganizarse. LIMINAL, estudio jurídico para personas y empresas. Agenda tu evaluación.">
 <meta property="og:title" content="LIMINAL — Estudio Jurídico">
 <meta property="og:description" content="Entre lo que termina y lo que comienza, está tu derecho.">
-<meta name="theme-color" content="#6b1212">
+<meta name="theme-color" content="#0b1332">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Gilda+Display&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%236b1212'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-size='17' fill='%23b8c4dc' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b1332'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-size='17' fill='%23F4F2EE' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
 <style>
 :root{
-  /* Paleta: burdeo (principal), celeste (texto sobre color), azul profundo y café antiguo (detalles) */
-  --rouge:#6b1212; --rouge-2:#5a0e0e; --clear:#b8c4dc; --noche:#0b1332; --noche-2:#070d24; --old:#9c7c67;
+  /* Paleta: azul profundo (principal), crema (texto sobre azul) y café antiguo (detalles) */
+  --clear:#F4F2EE; --noche:#0b1332; --noche-2:#070d24; --old:#9c7c67;
   --arena:#F4F2EE; --arena-2:#E9E3D8;
   --bronce:#9c7c67; --bronce-claro:#b8c4dc; --piedra:#5d6270; --blanco:#FAF9F7;
   /* Tipografía principal: Goldenbook (Mark Simonson). Se usa si se carga el kit de Adobe Fonts;
@@ -35,7 +35,7 @@ a{color:inherit}
 :focus-visible{outline:2px solid var(--bronce);outline-offset:3px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
 h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.005em;font-synthesis:none}
-h2{font-size:clamp(2.6rem,5.6vw,4.5rem);color:var(--rouge)}
+h2{font-size:clamp(2.6rem,5.6vw,4.5rem);color:var(--noche)}
 h2 strong{font-weight:400;display:block}
 h3{font-size:clamp(1.5rem,2.4vw,1.8rem);font-weight:400}
 p{max-width:60ch}
@@ -43,23 +43,26 @@ section{padding:clamp(4rem,9vw,7rem) 0}
 .num{display:block;font-family:var(--serif);font-weight:400;font-size:1.2rem;color:var(--bronce);margin-bottom:.7rem}
 .num::after{content:"";display:block;width:min(220px,55%);height:1px;background:currentColor;margin-top:.6rem}
 .logo{font-family:var(--logo);font-weight:500;letter-spacing:.42em;text-decoration:none;font-size:1.05rem;padding-left:.42em}
+.nav .logo{font-size:clamp(1.45rem,2.4vw,1.9rem)}
 
 /* Botones */
 .btn{display:inline-block;font-family:var(--sans);font-size:.92rem;font-weight:500;letter-spacing:.03em;text-decoration:none;padding:1rem 2rem;
-  border:1px solid var(--clear);background:var(--clear);color:var(--rouge);cursor:pointer;transition:background .3s,color .3s,border-color .3s}
+  border:1px solid var(--clear);background:var(--clear);color:var(--noche);cursor:pointer;transition:background .3s,color .3s,border-color .3s}
 .btn:hover{background:#fff;border-color:#fff}
-.btn.linea{background:transparent;color:var(--clear);border-color:rgba(184,196,220,.45)}
+.btn.linea{background:transparent;color:var(--clear);border-color:rgba(244,242,238,.45)}
 .btn.linea:hover{border-color:var(--clear);color:#fff}
 
 /* Navegación */
-.nav{position:fixed;inset:0 0 auto 0;z-index:60;transition:background .4s}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
-.nav .logo{color:var(--clear)}
-.nav.solid{background:rgba(107,18,18,.97);backdrop-filter:blur(8px)}
+.nav{position:fixed;inset:0 0 auto 0;z-index:60;background:transparent;color:var(--noche);transition:color .3s}
+.nav.claro{color:var(--clear)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+.nav .logo{color:inherit}
 .nav-right{display:flex;align-items:center;gap:1.6rem}
-.cta-mini{color:var(--clear);text-decoration:none;font-size:.85rem;border:1px solid rgba(184,196,220,.5);padding:.5rem 1rem;transition:background .3s,color .3s}
-.cta-mini:hover{background:var(--clear);color:var(--rouge)}
-.menu-btn{display:flex;align-items:center;gap:.7rem;background:none;border:0;color:var(--clear);font:inherit;font-size:.85rem;cursor:pointer;padding:.5rem 0}
+.cta-mini{color:inherit;text-decoration:none;font-size:.85rem;border:1px solid currentColor;padding:.5rem 1rem;transition:background .3s,color .3s}
+.cta-mini:hover{background:var(--noche);color:var(--clear);border-color:var(--noche)}
+.nav.claro .cta-mini:hover{background:var(--clear);color:var(--noche);border-color:var(--clear)}
+.menu-open .nav{color:var(--clear)}
+.menu-btn{display:flex;align-items:center;gap:.7rem;background:none;border:0;color:inherit;font:inherit;font-size:.85rem;cursor:pointer;padding:.5rem 0}
 .menu-btn i{display:block;width:26px;height:9px;position:relative}
 .menu-btn i::before,.menu-btn i::after{content:"";position:absolute;left:0;right:0;height:1px;background:currentColor;transition:transform .35s}
 .menu-btn i::before{top:0}.menu-btn i::after{bottom:0}
@@ -67,14 +70,14 @@ section{padding:clamp(4rem,9vw,7rem) 0}
 .menu-open .menu-btn i::after{transform:translateY(-4px) rotate(-45deg)}
 .menu-open .cta-mini{opacity:0;pointer-events:none}
 @media (max-width:640px){.cta-mini{display:none}.menu-btn .t{display:none}}
-.menu{position:fixed;inset:0;z-index:55;background:var(--rouge);color:var(--clear);display:flex;flex-direction:column;justify-content:center;gap:2.6rem;
+.menu{position:fixed;inset:0;z-index:55;background:var(--noche);color:var(--clear);display:flex;flex-direction:column;justify-content:center;gap:2.6rem;
   padding:100px max(var(--pad),calc((100vw - var(--max))/2 + var(--pad))) 3rem;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s;overflow:auto}
 .menu-open .menu{opacity:1;visibility:visible}
 .menu ol{list-style:none}
-.menu a.item{display:inline-flex;align-items:baseline;gap:1rem;text-decoration:none;font-family:var(--serif);font-weight:400;font-size:clamp(2rem,5vw,3.4rem);line-height:1.25;color:rgba(184,196,220,.8);transition:color .25s}
+.menu a.item{display:inline-flex;align-items:baseline;gap:1rem;text-decoration:none;font-family:var(--serif);font-weight:400;font-size:clamp(2rem,5vw,3.4rem);line-height:1.25;color:rgba(244,242,238,.8);transition:color .25s}
 .menu a.item small{font-size:.95rem;color:var(--old);font-weight:500;min-width:1.8rem}
 .menu a.item:hover{color:#fff}
-.menu .datos{font-size:.9rem;line-height:1.8;color:rgba(184,196,220,.7);padding-left:1.4rem;border-left:1px solid rgba(184,154,98,.45)}
+.menu .datos{font-size:.9rem;line-height:1.8;color:rgba(244,242,238,.7);padding-left:1.4rem;border-left:1px solid rgba(184,154,98,.45)}
 .menu .datos a{text-decoration:none;display:block}
 .menu .datos a:hover{color:var(--bronce-claro)}
 
@@ -113,12 +116,11 @@ section{padding:clamp(4rem,9vw,7rem) 0}
 .situaciones .cierre strong{color:var(--noche);font-weight:600}
 
 /* 02 · Servicios */
-.servicios{background:var(--rouge);color:var(--clear)}
-.servicios h2{color:var(--clear)}
+.servicios{background:rgba(239,233,221,.55)}
 .servicios .cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);margin-top:3rem}
-.servicios h3{color:var(--clear);font-size:clamp(1.7rem,3vw,2.2rem);padding-bottom:.9rem;border-bottom:2px solid var(--old);margin-bottom:.4rem}
+.servicios h3{color:var(--noche);font-size:clamp(1.7rem,3vw,2.2rem);padding-bottom:.9rem;border-bottom:2px solid var(--old);margin-bottom:.4rem}
 .servicios ul{list-style:none}
-.servicios li{padding:.9rem 0;border-bottom:1px solid rgba(184,196,220,.2);color:var(--clear)}
+.servicios li{padding:.9rem 0;border-bottom:1px solid rgba(11,19,50,.15);color:var(--noche)}
 
 /* 03 · Cómo trabajamos */
 .metodo{position:relative;background:var(--noche);color:var(--clear);overflow:hidden}
@@ -128,12 +130,12 @@ section{padding:clamp(4rem,9vw,7rem) 0}
 .pasos li{border-top:1px solid var(--old);padding-top:1.2rem}
 .pasos b{display:block;font-family:var(--serif);font-weight:400;color:var(--old);font-size:1.1rem;margin-bottom:.3rem}
 .pasos h3{margin-bottom:.4rem}
-.pasos p{color:rgba(184,196,220,.78);font-size:1.02rem}
+.pasos p{color:rgba(244,242,238,.78);font-size:1.02rem}
 
 /* 04 · Compromiso */
 .compromiso{background:transparent}
 .compromiso .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.5rem,6vw,6rem);align-items:end}
-.compromiso blockquote{font-family:var(--serif);font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.25;color:var(--rouge);border-left:2px solid var(--rouge);padding-left:1.4rem;margin-top:2rem;max-width:20ch}
+.compromiso blockquote{font-family:var(--serif);font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.25;color:var(--noche);border-left:2px solid var(--noche);padding-left:1.4rem;margin-top:2rem;max-width:20ch}
 .comp-list{list-style:none;margin-top:2rem}
 .comp-list li{padding:1.2rem 0;border-top:1px solid rgba(11,19,50,.2)}
 .comp-list li:last-child{border-bottom:1px solid rgba(23,42,69,.15)}
@@ -141,10 +143,10 @@ section{padding:clamp(4rem,9vw,7rem) 0}
 .comp-list span{color:var(--piedra)}
 
 /* 05 · Contacto */
-.contacto{background:var(--rouge);color:var(--clear)}
+.contacto{background:var(--noche);color:var(--clear)}
 .contacto h2{color:var(--clear)}
 .contacto .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(2.5rem,6vw,6rem);align-items:start}
-.contacto .sub{color:rgba(184,196,220,.72);margin:1.3rem 0 2rem}
+.contacto .sub{color:rgba(244,242,238,.72);margin:1.3rem 0 2rem}
 .contacto .directo{display:flex;flex-direction:column;gap:.6rem;font-size:.95rem}
 .contacto .directo a{text-decoration:none;color:var(--clear)}
 .contacto .directo a:hover{text-decoration:underline}
@@ -153,21 +155,21 @@ form{background:var(--blanco);color:var(--noche);padding:clamp(1.6rem,4vw,2.6rem
 label,.lbl{display:block;font-size:.8rem;font-weight:500;margin-bottom:.35rem;color:#3a4556}
 input,textarea{width:100%;font:inherit;font-size:1rem;color:var(--noche);background:transparent;border:0;border-bottom:1px solid rgba(23,42,69,.28);padding:.55rem 0;border-radius:0;transition:border-color .3s}
 textarea{resize:vertical;min-height:96px}
-input:focus,textarea:focus{outline:none;border-bottom-color:var(--rouge)}
+input:focus,textarea:focus{outline:none;border-bottom-color:var(--noche)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
 .radio{display:flex;gap:1.6rem}
 .radio label{display:flex;align-items:center;gap:.5rem;font-size:.95rem;font-weight:400;margin:0;cursor:pointer}
-.radio input{width:16px;height:16px;accent-color:var(--rouge)}
-form .btn{width:100%;margin-top:.4rem;background:var(--rouge);border-color:var(--rouge);color:var(--clear)}
-form .btn:hover{background:var(--noche);border-color:var(--noche);color:var(--clear)}
+.radio input{width:16px;height:16px;accent-color:var(--noche)}
+form .btn{width:100%;margin-top:.4rem;background:var(--noche);border-color:var(--noche);color:var(--clear)}
+form .btn:hover{background:var(--old);border-color:var(--old);color:#fff}
 .form-status{margin-top:.9rem;font-size:.9rem;min-height:1.3em}
 .form-note{font-size:.78rem;color:var(--piedra)}
 
-footer{background:var(--noche);color:rgba(184,196,220,.6);padding:2.2rem 0;font-size:.8rem}
+footer{background:var(--noche);color:rgba(244,242,238,.6);padding:2.2rem 0;font-size:.8rem}
 footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center}
 footer .logo{color:var(--clear);font-size:.9rem}
 
-.wa-float{position:fixed;right:1.2rem;bottom:1.2rem;z-index:40;width:54px;height:54px;border-radius:50%;background:var(--rouge);border:1px solid var(--clear);display:grid;place-items:center;color:var(--clear);box-shadow:0 8px 24px rgba(15,30,51,.25)}
+.wa-float{position:fixed;right:1.2rem;bottom:1.2rem;z-index:40;width:54px;height:54px;border-radius:50%;background:var(--noche);border:1px solid var(--clear);display:grid;place-items:center;color:var(--clear);box-shadow:0 8px 24px rgba(15,30,51,.25)}
 .wa-float svg{width:24px;height:24px}
 
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .9s ease,transform .9s ease}
@@ -219,7 +221,7 @@ footer .logo{color:var(--clear);font-size:.9rem}
 
 <main>
 <!-- 00 · INICIO -->
-<section class="hero" id="inicio" aria-label="Inicio">
+<section class="hero" data-oscuro id="inicio" aria-label="Inicio">
   <figure class="foto" aria-hidden="true"><img src="img/cordillera.webp" alt=""></figure>
   <div class="wrap">
     <p class="marca entra">LIMINAL · ESTUDIO JURÍDICO</p>
@@ -281,7 +283,7 @@ footer .logo{color:var(--clear);font-size:.9rem}
 </section>
 
 <!-- 03 · CÓMO TRABAJAMOS -->
-<section class="metodo" id="metodologia">
+<section class="metodo" data-oscuro id="metodologia">
   <div class="wrap">
     <div class="reveal"><span class="num">03.</span><h2>Cómo <strong>trabajamos.</strong></h2></div>
     <ol class="pasos reveal">
@@ -312,7 +314,7 @@ footer .logo{color:var(--clear);font-size:.9rem}
 </section>
 
 <!-- 05 · CONTACTO -->
-<section class="contacto" id="contacto">
+<section class="contacto" data-oscuro id="contacto">
   <div class="wrap grid">
     <div class="reveal">
       <span class="num">05.</span>
@@ -345,7 +347,7 @@ footer .logo{color:var(--clear);font-size:.9rem}
 </section>
 </main>
 
-<footer>
+<footer data-oscuro>
   <div class="wrap">
     <a href="#inicio" class="logo">LIMINAL</a>
     <span>© <span id="year"></span> LIMINAL Estudio Jurídico · Fotos: Sebastián Silva Solar y Benjamín Gremler (Unsplash)</span>
@@ -369,7 +371,13 @@ document.getElementById("year").textContent = new Date().getFullYear();
 
 /* Navegación */
 const nav = document.getElementById("nav"), btn = document.getElementById("menuBtn");
-const onScroll = () => nav.classList.toggle("solid", window.scrollY > 40);
+const oscuros = [...document.querySelectorAll("[data-oscuro]")];
+const onScroll = () => {
+  const y = 42; // altura media de la barra
+  const sobreOscuro = oscuros.some(el => { const r = el.getBoundingClientRect(); return r.top <= y && r.bottom >= y; });
+  nav.classList.toggle("claro", sobreOscuro);
+};
+addEventListener("resize", onScroll);
 addEventListener("scroll", onScroll, {passive:true}); onScroll();
 function setMenu(open){
   document.body.classList.toggle("menu-open", open);
