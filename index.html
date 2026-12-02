@@ -28,15 +28,16 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:var(--sans);color:var(--noche);background:var(--arena);font-size:1rem;line-height:1.65;-webkit-font-smoothing:antialiased}
+html{background:#EFE9DD}
+body{font-family:var(--sans);color:var(--noche);background:transparent;font-size:1.08rem;line-height:1.65;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--bronce);outline-offset:3px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
 h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.005em;font-synthesis:none}
-h2{font-size:clamp(2.2rem,4.8vw,3.8rem);color:var(--rouge)}
+h2{font-size:clamp(2.6rem,5.6vw,4.5rem);color:var(--rouge)}
 h2 strong{font-weight:400;display:block}
-h3{font-size:clamp(1.35rem,2.2vw,1.6rem);font-weight:400}
+h3{font-size:clamp(1.5rem,2.4vw,1.8rem);font-weight:400}
 p{max-width:60ch}
 section{padding:clamp(4rem,9vw,7rem) 0}
 .num{display:block;font-family:var(--serif);font-weight:400;font-size:1.2rem;color:var(--bronce);margin-bottom:.7rem}
@@ -54,7 +55,7 @@ section{padding:clamp(4rem,9vw,7rem) 0}
 .nav{position:fixed;inset:0 0 auto 0;z-index:60;transition:background .4s}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
 .nav .logo{color:var(--clear)}
-.nav.solid{background:rgba(107,18,18,.96);backdrop-filter:blur(8px)}
+.nav.solid{background:rgba(107,18,18,.97);backdrop-filter:blur(8px)}
 .nav-right{display:flex;align-items:center;gap:1.6rem}
 .cta-mini{color:var(--clear);text-decoration:none;font-size:.85rem;border:1px solid rgba(184,196,220,.5);padding:.5rem 1rem;transition:background .3s,color .3s}
 .cta-mini:hover{background:var(--clear);color:var(--rouge)}
@@ -77,41 +78,47 @@ section{padding:clamp(4rem,9vw,7rem) 0}
 .menu .datos a{text-decoration:none;display:block}
 .menu .datos a:hover{color:var(--bronce-claro)}
 
+/* Fondo fijo: cóndor en blanco y negro bajo un velo crema (queda quieto mientras el contenido se desplaza) */
+.fondo{position:fixed;inset:0;z-index:-1;background:#EFE9DD;pointer-events:none}
+.fondo img{width:100%;height:100%;object-fit:cover;object-position:47% 45%;filter:grayscale(1) contrast(1.05);mix-blend-mode:multiply;opacity:.6}
+.fondo::after{content:"";position:absolute;inset:0;background:rgba(239,233,221,.35)}
+
 /* Fotos tratadas */
 .foto{position:absolute;margin:0}
 .foto img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08)}
 
 /* Portada */
-.hero{position:relative;min-height:min(86svh,780px);background:var(--rouge);color:var(--clear);overflow:hidden;display:flex;align-items:flex-end;padding:0 0 clamp(3rem,8vh,5rem)}
+.hero{position:relative;min-height:min(88svh,800px);background:#1a1a1a;color:var(--clear);overflow:hidden;display:flex;align-items:flex-end;padding:0 0 clamp(3rem,8vh,5rem)}
 .hero .foto{inset:0}
-.hero .foto img{object-position:center 35%;opacity:.38;mix-blend-mode:luminosity;filter:grayscale(1) contrast(1.15)}
-.hero .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--rouge) 8%,rgba(107,18,18,.35) 55%,rgba(107,18,18,.6) 100%)}
+.hero .foto img{object-position:center 35%;filter:grayscale(1) contrast(1.1)}
+.hero .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,10,12,.85) 0%,rgba(10,10,12,.55) 50%,rgba(10,10,12,.2) 100%),linear-gradient(90deg,rgba(10,10,12,.45) 0%,transparent 70%)}
 .hero .wrap{position:relative;z-index:3;width:100%}
-.hero .marca{font-size:.75rem;letter-spacing:.42em;color:var(--clear);opacity:.85;margin-bottom:1.4rem}
-.hero h1{font-size:clamp(3rem,8vw,6.4rem);font-weight:400;line-height:.98}
+.hero .marca{font-size:.8rem;letter-spacing:.42em;color:var(--clear);opacity:.85;margin-bottom:1.4rem}
+.hero h1{font-size:clamp(3.3rem,9vw,7.4rem);font-weight:400;line-height:.98}
 .hero h1 strong{white-space:nowrap}
 .hero h1 strong{font-weight:400;display:block}
-.hero .quote{font-family:var(--serif);font-size:clamp(1.2rem,2vw,1.5rem);color:var(--clear);margin:1.6rem 0 2.2rem}
+.hero .quote{font-family:var(--serif);font-size:clamp(1.35rem,2.3vw,1.8rem);color:var(--clear);margin:1.6rem 0 2.2rem}
 .acciones{display:flex;flex-wrap:wrap;gap:.8rem}
 .hero .entra{opacity:0;animation:aparecer 1.2s ease forwards}
 .hero .entra:nth-child(2){animation-delay:.15s}.hero .entra:nth-child(3){animation-delay:.3s}.hero .entra:nth-child(4){animation-delay:.45s}
 @keyframes aparecer{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 
 /* 01 · Situaciones */
-.situaciones{background:var(--arena)}
-.situaciones .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.5rem,6vw,6rem);align-items:end}
-.preguntas{list-style:none;color:var(--noche);font-family:var(--serif);font-size:clamp(1.4rem,2.4vw,1.9rem);line-height:1.3}
+.situaciones{background:transparent}
+.situaciones .grid{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(2.5rem,6vw,6rem);align-items:end}
+.preguntas{list-style:none;color:var(--noche);font-family:var(--serif);font-size:clamp(1.55rem,2.7vw,2.15rem);line-height:1.3}
 .preguntas li{padding:.75rem 0;border-bottom:1px solid rgba(23,42,69,.14)}
 .preguntas li:first-child{border-top:1px solid rgba(23,42,69,.14)}
-.situaciones .cierre{font-size:1.05rem;color:#3a4556;margin-top:1.6rem}
+.situaciones .cierre{font-size:1.15rem;color:#3a4556;margin-top:1.6rem}
 .situaciones .cierre strong{color:var(--noche);font-weight:600}
 
 /* 02 · Servicios */
-.servicios{background:var(--blanco)}
+.servicios{background:var(--rouge);color:var(--clear)}
+.servicios h2{color:var(--clear)}
 .servicios .cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);margin-top:3rem}
-.servicios h3{color:var(--noche);font-size:clamp(1.7rem,3vw,2.2rem);padding-bottom:.9rem;border-bottom:2px solid var(--old);margin-bottom:.4rem}
+.servicios h3{color:var(--clear);font-size:clamp(1.7rem,3vw,2.2rem);padding-bottom:.9rem;border-bottom:2px solid var(--old);margin-bottom:.4rem}
 .servicios ul{list-style:none}
-.servicios li{padding:.85rem 0;border-bottom:1px solid rgba(23,42,69,.1);color:#2c3a50}
+.servicios li{padding:.9rem 0;border-bottom:1px solid rgba(184,196,220,.2);color:var(--clear)}
 
 /* 03 · Cómo trabajamos */
 .metodo{position:relative;background:var(--noche);color:var(--clear);overflow:hidden}
@@ -121,18 +128,16 @@ section{padding:clamp(4rem,9vw,7rem) 0}
 .pasos li{border-top:1px solid var(--old);padding-top:1.2rem}
 .pasos b{display:block;font-family:var(--serif);font-weight:400;color:var(--old);font-size:1.1rem;margin-bottom:.3rem}
 .pasos h3{margin-bottom:.4rem}
-.pasos p{color:rgba(184,196,220,.7);font-size:.93rem}
+.pasos p{color:rgba(184,196,220,.78);font-size:1.02rem}
 
 /* 04 · Compromiso */
-.compromiso .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2.5rem,6vw,6rem);align-items:center}
-.comp-foto{position:relative;aspect-ratio:4/5;overflow:hidden;background:#f2f2f3;margin:0}
-.comp-foto img{width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
-.comp-foto figcaption{position:absolute;left:1.6rem;right:1.6rem;bottom:1.6rem;padding-left:1.2rem;border-left:1px solid var(--rouge);
-  font-family:var(--serif);font-size:clamp(1.3rem,2.2vw,1.7rem);line-height:1.3;color:var(--rouge)}
+.compromiso{background:transparent}
+.compromiso .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.5rem,6vw,6rem);align-items:end}
+.compromiso blockquote{font-family:var(--serif);font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.25;color:var(--rouge);border-left:2px solid var(--rouge);padding-left:1.4rem;margin-top:2rem;max-width:20ch}
 .comp-list{list-style:none;margin-top:2rem}
-.comp-list li{padding:1.1rem 0;border-top:1px solid rgba(23,42,69,.15)}
+.comp-list li{padding:1.2rem 0;border-top:1px solid rgba(11,19,50,.2)}
 .comp-list li:last-child{border-bottom:1px solid rgba(23,42,69,.15)}
-.comp-list strong{display:block;color:var(--noche);font-family:var(--serif);font-size:1.45rem;font-weight:400}
+.comp-list strong{display:block;color:var(--noche);font-family:var(--serif);font-size:1.65rem;font-weight:400}
 .comp-list span{color:var(--piedra)}
 
 /* 05 · Contacto */
@@ -172,7 +177,6 @@ footer .logo{color:var(--clear);font-size:.9rem}
   .hero .foto img{object-position:58% 35%}
   .situaciones .grid,.servicios .cols,.compromiso .grid,.contacto .grid{grid-template-columns:1fr}
   .pasos{grid-template-columns:1fr 1fr}
-  .comp-foto{aspect-ratio:5/4}
 }
 @media (max-width:560px){
   .pasos,.two{grid-template-columns:1fr}
@@ -186,6 +190,7 @@ footer .logo{color:var(--clear);font-size:.9rem}
 </style>
 </head>
 <body>
+<div class="fondo" aria-hidden="true"><img src="img/condor.webp" alt=""></div>
 
 <header class="nav" id="nav">
   <div class="wrap">
@@ -291,13 +296,12 @@ footer .logo{color:var(--clear);font-size:.9rem}
 <!-- 04 · COMPROMISO -->
 <section class="compromiso" id="compromiso">
   <div class="wrap grid">
-    <figure class="comp-foto reveal">
-      <img src="img/condor.webp" alt="Cóndor andino planeando en el cielo" loading="lazy">
-      <figcaption>No prometemos resultados judiciales. Prometemos claridad y presencia.</figcaption>
-    </figure>
     <div class="reveal">
       <span class="num">04.</span>
       <h2>Nuestro <strong>compromiso.</strong></h2>
+      <blockquote>No prometemos resultados judiciales. Prometemos claridad y presencia.</blockquote>
+    </div>
+    <div class="reveal">
       <ul class="comp-list">
         <li><strong>Claridad</strong><span>Siempre sabrás en qué etapa está tu caso.</span></li>
         <li><strong>Honorarios transparentes</strong><span>Costo por escrito antes de empezar. Sin sorpresas.</span></li>
