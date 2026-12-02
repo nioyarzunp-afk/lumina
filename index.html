@@ -10,13 +10,16 @@
 <meta name="theme-color" content="#172A45">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Gilda+Display&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23172A45'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-size='17' fill='%23B89A62' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
 <style>
 :root{
   --noche:#172A45; --noche-2:#0f1e33; --arena:#F3EFE8; --arena-2:#E9E3D8;
   --bronce:#B89A62; --bronce-claro:#D9C59C; --piedra:#626873; --blanco:#FBF9F5;
-  --serif:"Cormorant Garamond", Georgia, serif;
+  /* Tipografía principal: Goldenbook (Mark Simonson). Se usa si se carga el kit de Adobe Fonts;
+     mientras tanto se ve Gilda Display, la alternativa libre más cercana. El logo mantiene su tipografía. */
+  --serif:"goldenbook","Goldenbook","Gilda Display", Georgia, serif;
+  --logo:"Cormorant Garamond", Georgia, serif;
   --sans:"Manrope", system-ui, sans-serif;
   --pad: clamp(1.4rem, 5vw, 5rem);
   --max: 1180px;
@@ -28,15 +31,15 @@ img{max-width:100%;display:block}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--bronce);outline-offset:3px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
-h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.08;letter-spacing:-.01em}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.005em;font-synthesis:none}
 h2{font-size:clamp(2.2rem,4.8vw,3.8rem)}
-h2 strong{font-weight:500;display:block}
+h2 strong{font-weight:400;display:block}
 h3{font-size:clamp(1.35rem,2.2vw,1.6rem);font-weight:400}
 p{max-width:60ch}
 section{padding:clamp(4rem,9vw,7rem) 0}
-.num{display:block;font-family:var(--serif);font-weight:500;font-size:1.2rem;color:var(--bronce);margin-bottom:.7rem}
+.num{display:block;font-family:var(--serif);font-weight:400;font-size:1.2rem;color:var(--bronce);margin-bottom:.7rem}
 .num::after{content:"";display:block;width:min(220px,55%);height:1px;background:currentColor;margin-top:.6rem}
-.logo{font-family:var(--serif);font-weight:500;letter-spacing:.42em;text-decoration:none;font-size:1.05rem;padding-left:.42em}
+.logo{font-family:var(--logo);font-weight:500;letter-spacing:.42em;text-decoration:none;font-size:1.05rem;padding-left:.42em}
 
 /* Botones */
 .btn{display:inline-block;font-family:var(--sans);font-size:.92rem;font-weight:500;letter-spacing:.03em;text-decoration:none;padding:1rem 2rem;
@@ -65,7 +68,7 @@ section{padding:clamp(4rem,9vw,7rem) 0}
   padding:100px max(var(--pad),calc((100vw - var(--max))/2 + var(--pad))) 3rem;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s;overflow:auto}
 .menu-open .menu{opacity:1;visibility:visible}
 .menu ol{list-style:none}
-.menu a.item{display:inline-flex;align-items:baseline;gap:1rem;text-decoration:none;font-family:var(--serif);font-weight:300;font-size:clamp(2rem,5vw,3.4rem);line-height:1.25;color:rgba(243,239,232,.8);transition:color .25s}
+.menu a.item{display:inline-flex;align-items:baseline;gap:1rem;text-decoration:none;font-family:var(--serif);font-weight:400;font-size:clamp(2rem,5vw,3.4rem);line-height:1.25;color:rgba(243,239,232,.8);transition:color .25s}
 .menu a.item small{font-size:.95rem;color:var(--bronce);font-weight:500;min-width:1.8rem}
 .menu a.item:hover{color:var(--arena)}
 .menu .datos{font-size:.9rem;line-height:1.8;color:rgba(243,239,232,.7);padding-left:1.4rem;border-left:1px solid rgba(184,154,98,.45)}
@@ -83,9 +86,9 @@ section{padding:clamp(4rem,9vw,7rem) 0}
 .hero .foto::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(90deg,var(--noche) 0%,rgba(23,42,69,.55) 35%,rgba(23,42,69,.15) 100%),linear-gradient(0deg,rgba(23,42,69,.7),transparent 45%)}
 .hero .wrap{position:relative;z-index:3;width:100%}
 .hero .marca{font-size:.75rem;letter-spacing:.42em;color:var(--bronce-claro);margin-bottom:1.4rem}
-.hero h1{font-size:clamp(3rem,8vw,6.4rem);font-weight:300;line-height:.98;max-width:9ch}
-.hero h1 strong{font-weight:500;display:block}
-.hero .quote{font-family:var(--serif);font-style:italic;font-size:clamp(1.2rem,2vw,1.5rem);color:rgba(243,239,232,.8);margin:1.6rem 0 2.2rem}
+.hero h1{font-size:clamp(3rem,8vw,6.4rem);font-weight:400;line-height:.98;max-width:9ch}
+.hero h1 strong{font-weight:400;display:block}
+.hero .quote{font-family:var(--serif);font-size:clamp(1.2rem,2vw,1.5rem);color:rgba(243,239,232,.8);margin:1.6rem 0 2.2rem}
 .acciones{display:flex;flex-wrap:wrap;gap:.8rem}
 .hero .entra{opacity:0;animation:aparecer 1.2s ease forwards}
 .hero .entra:nth-child(2){animation-delay:.15s}.hero .entra:nth-child(3){animation-delay:.3s}.hero .entra:nth-child(4){animation-delay:.45s}
@@ -115,7 +118,7 @@ section{padding:clamp(4rem,9vw,7rem) 0}
 .metodo .wrap{position:relative;z-index:3}
 .pasos{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;margin-top:3rem}
 .pasos li{border-top:1px solid var(--bronce);padding-top:1.2rem}
-.pasos b{display:block;font-family:var(--serif);font-weight:500;color:var(--bronce-claro);font-size:1.1rem;margin-bottom:.3rem}
+.pasos b{display:block;font-family:var(--serif);font-weight:400;color:var(--bronce-claro);font-size:1.1rem;margin-bottom:.3rem}
 .pasos h3{margin-bottom:.4rem}
 .pasos p{color:rgba(243,239,232,.7);font-size:.93rem}
 
@@ -125,11 +128,11 @@ section{padding:clamp(4rem,9vw,7rem) 0}
 .comp-foto .foto{inset:0}
 .comp-foto .foto::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,transparent 45%,rgba(23,42,69,.85))}
 .comp-foto blockquote{position:absolute;z-index:3;left:1.6rem;right:1.6rem;bottom:1.6rem;padding-left:1.2rem;border-left:1px solid var(--bronce);
-  font-family:var(--serif);font-style:italic;font-size:clamp(1.3rem,2.2vw,1.7rem);line-height:1.3;color:var(--arena)}
+  font-family:var(--serif);font-size:clamp(1.3rem,2.2vw,1.7rem);line-height:1.3;color:var(--arena)}
 .comp-list{list-style:none;margin-top:2rem}
 .comp-list li{padding:1.1rem 0;border-top:1px solid rgba(23,42,69,.15)}
 .comp-list li:last-child{border-bottom:1px solid rgba(23,42,69,.15)}
-.comp-list strong{display:block;font-family:var(--serif);font-size:1.45rem;font-weight:500}
+.comp-list strong{display:block;font-family:var(--serif);font-size:1.45rem;font-weight:400}
 .comp-list span{color:var(--piedra)}
 
 /* 05 · Contacto */
