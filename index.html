@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LIMINAL — Estudio Jurídico | Transformar el presente</title>
-<meta name="description" content="Despidos, separaciones, herencias, deudas, empresas que deben reorganizarse. LIMINAL, estudio jurídico para personas y empresas. Agenda tu evaluación.">
+<meta name="description" content="LIMINAL, estudio jurídico especializado en derecho concursal para personas y empresas. Analizamos tu crisis patrimonial desde todos los ángulos para definir la solución correcta.">
 <meta property="og:title" content="LIMINAL — Estudio Jurídico">
 <meta property="og:description" content="Entre lo que termina y lo que comienza, está tu derecho.">
 <meta name="theme-color" content="#0b1332">
@@ -124,11 +124,25 @@ footer .logo{width:150px}
 .fila.cab{border-top:0;padding:0 0 .6rem}
 .fila.cab span{font-family:var(--sans)!important;font-size:.8rem!important;letter-spacing:.14em;color:var(--old)!important}
 
-/* 02 · Servicios */
+/* 02 · Mirada integral */
+.integral{background:var(--noche);color:var(--clear)}
+.integral h2{color:var(--clear)}
+.intro-integral .sub{color:rgba(244,242,238,.78);margin-top:1.4rem;font-size:1.12rem;max-width:62ch}
+.angulos{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin-top:3rem;border-top:1px solid rgba(244,242,238,.18);border-left:1px solid rgba(244,242,238,.18)}
+.angulos li{padding:1.6rem 1.5rem 1.8rem;border-right:1px solid rgba(244,242,238,.18);border-bottom:1px solid rgba(244,242,238,.18)}
+.angulos b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(1.4rem,2.2vw,1.75rem);margin-bottom:.4rem;color:var(--clear)}
+.angulos span{color:rgba(244,242,238,.72);font-size:1rem;line-height:1.5}
+.resultado{font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.4rem);margin-top:2.4rem;color:var(--clear)}
+.resultado strong{font-weight:400;color:var(--old)}
+
+/* 03 · Servicios */
 .servicios{background:rgba(239,233,221,.55)}
 .servicios .cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);margin-top:3rem}
 .servicios h3{color:var(--noche);font-size:clamp(1.7rem,3vw,2.2rem);padding-bottom:.9rem;border-bottom:2px solid var(--old);margin-bottom:.4rem}
 .servicios ul{list-style:none}
+.complementa{margin-top:3rem;padding-top:1.6rem;border-top:2px solid var(--old)}
+.complementa h3{border:0!important;padding:0!important;font-size:1.3rem!important;margin-bottom:.6rem}
+.complementa p{max-width:none;color:var(--noche);line-height:1.9}
 .servicios li{padding:.9rem 0;border-bottom:1px solid rgba(11,19,50,.15);color:var(--noche)}
 
 /* 03 · Cómo trabajamos */
@@ -188,12 +202,13 @@ footer .logo{color:var(--clear)}
   .hero .foto img{object-position:58% 35%}
   .servicios .cols,.compromiso .grid,.contacto .grid{grid-template-columns:1fr}
   .pasos{grid-template-columns:1fr 1fr}
+  .angulos{grid-template-columns:1fr 1fr}
 }
 @media (max-width:560px){
   .fila{grid-template-columns:1fr;gap:.5rem}
   .fila i{width:26px;transform:rotate(90deg);margin:1.1rem 0 1.2rem -4px}
   .fila.cab{display:none}
-  .pasos,.two{grid-template-columns:1fr}
+  .pasos,.two,.angulos{grid-template-columns:1fr}
   .acciones .btn{flex:1 1 100%;text-align:center}
 }
 @media (prefers-reduced-motion:reduce){
@@ -220,10 +235,11 @@ footer .logo{color:var(--clear)}
   <ol>
     <li><a class="item" href="#inicio"><small>00.</small>Inicio</a></li>
     <li><a class="item" href="#situaciones"><small>01.</small>Tu momento</a></li>
-    <li><a class="item" href="#servicios"><small>02.</small>Servicios</a></li>
-    <li><a class="item" href="#metodologia"><small>03.</small>Cómo trabajamos</a></li>
-    <li><a class="item" href="#compromiso"><small>04.</small>Compromiso</a></li>
-    <li><a class="item" href="#contacto"><small>05.</small>Contacto</a></li>
+    <li><a class="item" href="#integral"><small>02.</small>Mirada integral</a></li>
+    <li><a class="item" href="#servicios"><small>03.</small>Servicios</a></li>
+    <li><a class="item" href="#metodologia"><small>04.</small>Cómo trabajamos</a></li>
+    <li><a class="item" href="#compromiso"><small>05.</small>Compromiso</a></li>
+    <li><a class="item" href="#contacto"><small>06.</small>Contacto</a></li>
   </ol>
   <div class="datos">
     <a href="#" class="js-wa" target="_blank" rel="noopener">WhatsApp</a>
@@ -236,7 +252,7 @@ footer .logo{color:var(--clear)}
 <section class="hero" data-oscuro id="inicio" aria-label="Inicio">
   <figure class="foto" aria-hidden="true"><img src="img/cordillera.webp" alt=""></figure>
   <div class="wrap">
-    <p class="marca entra">ESTUDIO JURÍDICO</p>
+    <p class="marca entra">DERECHO CONCURSAL INTEGRAL</p>
     <h1 class="entra">Transformar <strong>el presente.</strong></h1>
     <p class="quote entra">Entre lo que termina y lo que comienza, está tu derecho.</p>
     <div class="acciones entra">
@@ -252,67 +268,87 @@ footer .logo{color:var(--clear)}
     <div class="intro reveal">
       <span class="num">01.</span>
       <h2>Tu presente <strong>no es tu futuro.</strong></h2>
-      <p class="cierre">Un despido, una separación, una deuda o una empresa que cambia de rumbo se sienten definitivos. No lo son. Son un umbral: el paso entre lo que termina y lo que viene. <strong>Este momento es pasajero, y tiene salida.</strong> Nuestro trabajo es encontrarla contigo.</p>
+      <p class="cierre">Una crisis financiera se siente definitiva. No lo es. Es un umbral: el paso entre lo que termina y lo que viene. <strong>Este momento es pasajero, y la ley tiene salidas para él.</strong> Nuestro trabajo es encontrar la correcta para ti.</p>
     </div>
     <div class="transiciones reveal" role="table" aria-label="De lo que vives hoy a lo que viene">
       <div class="fila cab" role="row"><span role="columnheader">Hoy</span><span aria-hidden="true"></span><span role="columnheader">Lo que viene</span></div>
-      <div class="fila" role="row"><span role="cell">Te despidieron o no te pagaron lo que corresponde.</span><i aria-hidden="true"></i><span role="cell">Reclamar lo que es tuyo y cerrar esa etapa.<small>Derecho laboral</small></span></div>
-      <div class="fila" role="row"><span role="cell">Una separación, una pensión, tus hijos en medio.</span><i aria-hidden="true"></i><span role="cell">Acuerdos claros para empezar una nueva etapa familiar.<small>Derecho de familia</small></span></div>
-      <div class="fila" role="row"><span role="cell">Una herencia que divide a la familia.</span><i aria-hidden="true"></i><span role="cell">Bienes ordenados y decisiones en paz.<small>Herencias y sucesiones</small></span></div>
-      <div class="fila" role="row"><span role="cell">Deudas que ya no puedes sostener.</span><i aria-hidden="true"></i><span role="cell">Una reorganización para volver a empezar.<small>Reorganización financiera</small></span></div>
-      <div class="fila" role="row"><span role="cell">Tu empresa está en crisis.</span><i aria-hidden="true"></i><span role="cell">Reorganizarla o cerrarla con orden, sin cargar el problema.<small>Empresas</small></span></div>
+      <div class="fila" role="row"><span role="cell">Deudas que ya no puedes pagar.</span><i aria-hidden="true"></i><span role="cell">Renegociarlas o liquidarlas para volver a empezar.<small>Persona deudora</small></span></div>
+      <div class="fila" role="row"><span role="cell">Cobranzas, demandas y embargos que se acumulan.</span><i aria-hidden="true"></i><span role="cell">Ordenar a todos tus acreedores en un solo procedimiento.<small>Procedimiento concursal</small></span></div>
+      <div class="fila" role="row"><span role="cell">Tu empresa no alcanza a cumplir sus pagos.</span><i aria-hidden="true"></i><span role="cell">Reorganizarla para que siga funcionando.<small>Reorganización de empresas</small></span></div>
+      <div class="fila" role="row"><span role="cell">Un negocio que ya no tiene cómo seguir.</span><i aria-hidden="true"></i><span role="cell">Cerrarlo con orden y sin arrastrar el problema.<small>Liquidación de empresas</small></span></div>
     </div>
   </div>
 </section>
 
-<!-- 02 · SERVICIOS -->
+<!-- 02 · MIRADA INTEGRAL -->
+<section class="integral" data-oscuro id="integral">
+  <div class="wrap">
+    <div class="reveal intro-integral">
+      <span class="num">02.</span>
+      <h2>Una crisis, <strong>todos los ángulos.</strong></h2>
+      <p class="sub">Una crisis patrimonial nunca tiene una sola causa ni afecta un solo frente. Por eso no la miramos solo desde el derecho concursal: la analizamos completa y, con todo a la vista, definimos la solución más correcta. No la más rápida ni la única que conocemos.</p>
+    </div>
+    <ol class="angulos reveal">
+      <li><b>Concursal</b><span>¿Conviene renegociar, reorganizar o liquidar?</span></li>
+      <li><b>Laboral</b><span>¿Qué pasa con tus trabajadores o con tu finiquito?</span></li>
+      <li><b>Tributario</b><span>¿Qué deudas fiscales hay y cómo se ordenan?</span></li>
+      <li><b>Familia</b><span>¿Cómo afecta a tu pareja, tus hijos o una pensión?</span></li>
+      <li><b>Patrimonio y herencias</b><span>¿Qué bienes están en juego y cómo protegerlos dentro de la ley?</span></li>
+      <li><b>Contratos y sociedades</b><span>¿Qué obligaciones, garantías y socios intervienen?</span></li>
+    </ol>
+    <p class="resultado reveal">Seis miradas, <strong>una sola estrategia.</strong></p>
+  </div>
+</section>
+
+<!-- 03 · SERVICIOS -->
 <section class="servicios" id="servicios">
   <div class="wrap">
-    <div class="reveal"><span class="num">02.</span><h2>Para cada transición, <strong>un camino.</strong></h2></div>
+    <div class="reveal"><span class="num">03.</span><h2>Derecho concursal, <strong>con mirada completa.</strong></h2></div>
     <div class="cols reveal">
       <div>
         <h3>Personas</h3>
         <ul>
-          <li>Derecho laboral</li>
-          <li>Derecho de familia</li>
-          <li>Herencias y sucesiones</li>
-          <li>Deudas y reorganización financiera personal</li>
-          <li>Derecho civil</li>
+          <li>Renegociación de deudas</li>
+          <li>Liquidación voluntaria de bienes</li>
+          <li>Defensa ante cobranzas y embargos</li>
           <li>Asesoría patrimonial</li>
         </ul>
       </div>
       <div>
         <h3>Empresas</h3>
         <ul>
-          <li>Derecho laboral empresarial</li>
-          <li>Derecho tributario</li>
-          <li>Reorganización y liquidación de empresas</li>
-          <li>Asesoría corporativa y contractual</li>
+          <li>Reorganización judicial</li>
+          <li>Liquidación voluntaria y defensa en liquidación forzosa</li>
+          <li>Negociación con acreedores</li>
           <li>Asesoría jurídica permanente</li>
         </ul>
       </div>
     </div>
+    <div class="complementa reveal">
+      <h3>Áreas que integran cada análisis</h3>
+      <p>Derecho laboral · Derecho tributario · Derecho de familia · Herencias y sucesiones · Derecho civil · Asesoría corporativa y contractual</p>
+    </div>
   </div>
 </section>
 
-<!-- 03 · CÓMO TRABAJAMOS -->
+<!-- 04 · CÓMO TRABAJAMOS -->
 <section class="metodo" data-oscuro id="metodologia">
   <div class="wrap">
-    <div class="reveal"><span class="num">03.</span><h2>Cómo <strong>trabajamos.</strong></h2></div>
+    <div class="reveal"><span class="num">04.</span><h2>Cómo <strong>trabajamos.</strong></h2></div>
     <ol class="pasos reveal">
       <li><b>1</b><h3>Escuchamos</h3><p>Tu historia completa, sin apuro.</p></li>
-      <li><b>2</b><h3>Analizamos</h3><p>Plazos, riesgos y opciones reales.</p></li>
-      <li><b>3</b><h3>Definimos</h3><p>Una estrategia clara, que decides tú.</p></li>
+      <li><b>2</b><h3>Analizamos</h3><p>Tu crisis desde todos sus ángulos.</p></li>
+      <li><b>3</b><h3>Definimos</h3><p>La solución más correcta, y la decides tú.</p></li>
       <li><b>4</b><h3>Acompañamos</h3><p>Hasta cerrar el proceso.</p></li>
     </ol>
   </div>
 </section>
 
-<!-- 04 · COMPROMISO -->
+<!-- 05 · COMPROMISO -->
 <section class="compromiso" id="compromiso">
   <div class="wrap grid">
     <div class="reveal">
-      <span class="num">04.</span>
+      <span class="num">05.</span>
       <h2>Nuestro <strong>compromiso.</strong></h2>
       <blockquote>No prometemos resultados judiciales. Prometemos claridad y presencia.</blockquote>
     </div>
@@ -326,13 +362,13 @@ footer .logo{color:var(--clear)}
   </div>
 </section>
 
-<!-- 05 · CONTACTO -->
+<!-- 06 · CONTACTO -->
 <section class="contacto" data-oscuro id="contacto">
   <div class="wrap grid">
     <div class="reveal">
-      <span class="num">05.</span>
+      <span class="num">06.</span>
       <h2>Da el <strong>primer paso.</strong></h2>
-      <p class="sub">Lo que estás viviendo tiene salida. Cuéntanos tu caso en pocas líneas y te respondemos para coordinar una evaluación y mostrarte tus alternativas.</p>
+      <p class="sub">Lo que estás viviendo tiene salida. Cuéntanos tu situación en pocas líneas y te respondemos para coordinar una evaluación integral de tu caso.</p>
       <div class="directo">
         <a href="#" class="js-wa" target="_blank" rel="noopener">WhatsApp directo</a>
         <a href="#" class="js-mail"></a>
